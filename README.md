@@ -1,8 +1,8 @@
-# AFG AI
+# SEDRA AI
 
-**AFG AI — One AI. Many capabilities. One intelligent platform.**
+**SEDRA AI — One AI. Many capabilities. One intelligent platform.**
 
-AFG AI is an Android-friendly and web-based AI assistant. The current repository contains a React/Vite client, an Express API, PostgreSQL persistence, a server-side provider gateway, and a Capacitor Android wrapper.
+SEDRA AI is an Android-friendly and web-based AI assistant. The current repository contains a React/Vite client, an Express API, PostgreSQL persistence, a server-side provider gateway, and a Capacitor Android wrapper.
 
 > **Project status:** Active development. Signed-in chat now attempts to persist user/assistant messages through the authenticated conversation API, and History loads server conversations. This integration has not been runtime-verified and still has known recovery, idempotency, legacy-history migration and localization gaps. Read [the Phase 1 gap analysis](docs/GAP_ANALYSIS_PHASE1.md) and [delivery plan](docs/DELIVERY_PLAN.md) before treating any capability as production-ready.
 
@@ -115,8 +115,8 @@ Cloudflare credentials are obtained from the Cloudflare dashboard/API Tokens wit
 - The catalog is metadata and discovery only. It does not blindly call documentation/homepage URLs. Create a server-side API connector with a verified endpoint, JSON Schema, authentication, and a successful connection test before enabling a third-party API as an AI tool.
 - Public APIs listings do **not** contain provider API secrets. The connector vault accepts no-auth, Bearer tokens, custom API-key headers (including `X-Mashape-Key`) and API-key query parameters; OAuth authorization-code/token-refresh flows need dedicated adapters. Each user supplies credentials from the provider's official account.
 - A user-linked GitHub OAuth account is available as a server-side chat tool for tool-capable models: list repositories/branches, inspect and search code, create a working branch, commit file changes to non-default branches, and open pull requests only when explicitly requested. Each user's OAuth token is encrypted at rest and scoped to that user's linked account; the model never receives the token. GitHub OAuth requires `GITHUB_OAUTH_CLIENT_ID`, `GITHUB_OAUTH_CLIENT_SECRET`, `APP_ORIGIN`, and `AFG_INTEGRATION_ENCRYPTION_KEY`. Only models whose live provider catalog advertises function/tool calling can use these tools.
-- The **9Router AI Gateway** is a separately hosted service. AFG AI proxies its documented chat, model discovery, image, TTS, STT, embeddings, web search/fetch, video-job and response utility endpoints without exposing the upstream key in the browser.
-- 9Router's RTK/Headroom token saving, Ponytail/Caveman prompt compression, multi-account rotation, quota tracking, token refresh, provider translation, combos, request logs and cloud sync remain managed by the 9Router dashboard. AFG AI links to that dashboard; it does not bypass provider limits or subscription terms.
+- The **9Router AI Gateway** is a separately hosted service. SEDRA AI proxies its documented chat, model discovery, image, TTS, STT, embeddings, web search/fetch, video-job and response utility endpoints without exposing the upstream key in the browser.
+- 9Router's RTK/Headroom token saving, Ponytail/Caveman prompt compression, multi-account rotation, quota tracking, token refresh, provider translation, combos, request logs and cloud sync remain managed by the 9Router dashboard. SEDRA AI links to that dashboard; it does not bypass provider limits or subscription terms.
 - Admin navigation includes **Universal API Hub**, **MCP Tools & Servers**, and **9Router AI Gateway**. Remote MCP servers require owner consent and a successful secure handshake; STDIO execution remains disabled.
 - Apply migrations 0012 through 0015 before using the API/MCP catalogs. Set `AFG_INTEGRATION_ENCRYPTION_KEY` before storing API or MCP credentials. See [Universal API Hub integration notes](docs/UNIVERSAL_API_HUB.md).
 
@@ -128,7 +128,7 @@ For existing installations that were bootstrapped with `database/schema.sql`, fo
 
 ## JARVIS Android device controls
 
-The optional JARVIS screen provides user-confirmed Android app launching, navigation, visible-text clicking and focused-field text entry through the native Capacitor bridge. It requires the installed Android APK and the user to enable the AFG AI Jarvis Accessibility Service in Android Settings. It is not available in a browser. Offline voice, floating overlays, hand gestures and autonomous social actions are not implemented. Read [JARVIS Android setup and limitations](docs/JARVIS_ANDROID.md).
+The optional JARVIS screen provides user-confirmed Android app launching, navigation, visible-text clicking and focused-field text entry through the native Capacitor bridge. It requires the installed Android APK and the user to enable the SEDRA AI Jarvis Accessibility Service in Android Settings. It is not available in a browser. Offline voice, floating overlays, hand gestures and autonomous social actions are not implemented. Read [JARVIS Android setup and limitations](docs/JARVIS_ANDROID.md).
 
 ## Android APK
 
