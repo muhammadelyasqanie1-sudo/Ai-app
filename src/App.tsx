@@ -117,7 +117,7 @@ export default function App() {
     return (saved === 'dark' || saved === 'light' || saved === 'neon' || saved === 'system') ? saved : 'system';
   });
 
-  // Open the device assistant first whenever the user enters AFG AI.
+  // Open the device assistant first whenever the user enters SEDRA AI.
   const [currentTab, setCurrentTab] = useState<TabType>('jarvis');
   const [user, setUser] = useState<UserProfile>(DEFAULT_USER);
   const [messages, setMessages] = useState<AfgMessage[]>(INITIAL_MESSAGES);
@@ -332,7 +332,7 @@ export default function App() {
     const portal = window.open('about:blank', '_blank');
     if (!portal) return;
     portal.opener = null;
-    portal.document.title = 'AFG AI Admin';
+    portal.document.title = 'SEDRA AI Admin';
     portal.document.body.textContent = appText.adminCheck;
     fetch(API_BASE_URL + '/api/9router/status', { credentials: 'include', cache: 'no-store' })
       .then(async (response) => {
@@ -1006,7 +1006,7 @@ export default function App() {
       {isAfgAssistantOpen && (
         <div className="afg-assistant-overlay fixed inset-0 z-[100] overflow-y-auto p-2 backdrop-blur-md sm:p-5" role="dialog" aria-modal="true" aria-label={appText.assistant} onClick={(event) => { if (event.target === event.currentTarget) setIsAfgAssistantOpen(false); }}>
           <div className="afg-assistant-overlay-header mx-auto mb-3 flex max-w-4xl items-center justify-between rounded-2xl border border-cyan-400/25 px-4 py-3 shadow-2xl">
-            <div className="flex items-center gap-2 text-sm font-bold text-cyan-200"><span className="grid h-8 w-8 place-items-center rounded-xl border border-cyan-300/30 bg-cyan-300/10">✦</span>AFG AI</div>
+            <div className="flex items-center gap-2 text-sm font-bold text-cyan-200"><span className="grid h-8 w-8 place-items-center rounded-xl border border-cyan-300/30 bg-cyan-300/10">✦</span>SEDRA AI</div>
             <button type="button" onClick={() => setIsAfgAssistantOpen(false)} className="rounded-xl border border-white/15 px-3 py-2 text-sm text-slate-200 hover:bg-white/10">{appText.close}</button>
           </div>
           <ErrorBoundary>
