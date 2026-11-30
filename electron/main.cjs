@@ -14,7 +14,7 @@ function createWindow() {
     show: false,
     backgroundColor: '#05060a',
     autoHideMenuBar: true,
-    title: 'AFG AI',
+    title: 'SEDRA AI',
     webPreferences: {
       contextIsolation: true,
       nodeIntegration: false,
