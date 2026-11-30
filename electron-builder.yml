@@ -1,5 +1,5 @@
 appId: ai.afg.desktop
-productName: AFG AI
+productName: SEDRA AI
 asar: true
 electronVersion: 22.3.27
 directories:
