@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.afgai.app',
-  appName: 'AFG AI',
+  appName: 'SEDRA AI',
   webDir: 'dist',
   server: {
     androidScheme: 'https',
